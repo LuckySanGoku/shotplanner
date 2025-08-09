@@ -1,0 +1,21 @@
+{
+  "scenes": [
+    {
+      "scene_index": 1,
+      "slugline": "EXT. HOTEL LOBBY - DAY",
+      "shots": [
+        {"shot_no": 1, "description": "Wide establishing shot of lobby", "shot_size": "WIDE", "shot_type": "Static"},
+        {"shot_no": 2, "description": "Medium shot of Gustave", "shot_size": "MEDIUM", "shot_type": "Dolly"},
+        {"shot_no": 3, "description": "Close up of Gustave speaking", "shot_size": "CLOSE UP", "shot_type": "Static"}
+      ]
+    },
+    {
+      "scene_index": 2,
+      "slugline": "INT. GUSTAVE'S OFFICE - CONTINUOUS",
+      "shots": [
+        {"shot_no": 4, "description": "Interior establishing shot", "shot_size": "WS", "shot_type": "Static"},
+        {"shot_no": 5, "description": "Over shoulder shot of reports", "shot_size": "MCU", "shot_type": "OTS"}
+      ]
+    }
+  ]
+}

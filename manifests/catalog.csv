@@ -1,0 +1,2 @@
+title,year,type,episode,source_url,license_notes,raw_path,text_json_path,include_in_corpus
+"The Grand Budapest Hotel",2014,"Shooting Script (example excerpt)",,,"Copyrighted; null","shotplanner_data/raw/shooting_scripts/grand_budapest_hotel_example.txt","shotplanner_data/processed/text/grand_budapest_hotel_example.json",true

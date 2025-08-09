@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shotplanner"
+version = "0.1.0"
+description = "Screenplay processing pipeline for TXT scripts and shotlists"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.0",
+    "pandas>=1.5",
+    "pyyaml>=6.0", 
+    "rich>=13.0",
+    "click>=8.0"
+]
+
+[project.scripts]
+shotplanner = "shotplanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shotplanner*"]
+
+[tool.setuptools.package-data]
+shotplanner = ["**/*.py"]

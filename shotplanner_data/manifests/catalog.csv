@@ -1,0 +1,2 @@
+title,year,type,episode,source_url,license_notes,raw_path,text_json_path,include_in_corpus,scene_count,total_shots
+Sample Script,2024,Shooting Script,,,Test data,shotplanner_data/raw/shooting_scripts/sample.txt,shotplanner_data/processed/text/sample.json,True,3,5

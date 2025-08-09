@@ -1,0 +1,6 @@
+sample:
+  title: "Sample Script"
+  year: 2024
+  type: "Shooting Script"
+  license_notes: "Test data"
+  include_in_corpus: true

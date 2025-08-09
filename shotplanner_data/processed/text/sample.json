@@ -1,0 +1,67 @@
+{
+  "title": "Sample Script",
+  "year": 2024,
+  "type": "Shooting Script",
+  "episode": null,
+  "source_url": null,
+  "license_notes": "Test data",
+  "include_in_corpus": true,
+  "raw_path": "shotplanner_data/raw/shooting_scripts/sample.txt",
+  "scenes": [
+    {
+      "scene_index": 1,
+      "slugline": "EXT. HOTEL LOBBY - DAY",
+      "text": "The grand marble lobby bustles with guests. GUSTAVE (40s), impeccably dressed, glides between customers.\n\nGUSTAVE\nWelcome to the Grand Budapest Hotel.",
+      "shot_list": [
+        {
+          "shot_no": 1,
+          "description": "Wide establishing shot of lobby",
+          "shot_size": "WS",
+          "shot_type": "Static",
+          "notes": ""
+        },
+        {
+          "shot_no": 2,
+          "description": "Medium shot of Gustave",
+          "shot_size": "MS",
+          "shot_type": "Dolly",
+          "notes": ""
+        },
+        {
+          "shot_no": 3,
+          "description": "Close up of Gustave speaking",
+          "shot_size": "CU",
+          "shot_type": "Static",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "scene_index": 2,
+      "slugline": "INT. GUSTAVE'S OFFICE - CONTINUOUS",
+      "text": "Gustave reviews the daily reports. A knock at the door.\n\nGUSTAVE\nEnter.",
+      "shot_list": [
+        {
+          "shot_no": 4,
+          "description": "Interior establishing shot",
+          "shot_size": "WS",
+          "shot_type": "Static",
+          "notes": ""
+        },
+        {
+          "shot_no": 5,
+          "description": "Over shoulder shot of reports",
+          "shot_size": "MCU",
+          "shot_type": "Over-Shoulder",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "scene_index": 3,
+      "slugline": "INT. KITCHEN - MORNING",
+      "text": "The kitchen staff prepares breakfast. Steam rises from the ovens.\n\nCHEF\nService in ten minutes!\n\nFADE OUT.",
+      "shot_list": []
+    }
+  ]
+}
